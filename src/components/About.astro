@@ -1,0 +1,53 @@
+---
+import CardAbout from "./ui/CardAbout.astro";
+import styles from "./styles/About.module.css";
+import { Leaf } from "lucide-astro";
+
+const aboutContent = await Astro.glob("../content/about.md");
+const about = aboutContent[0];
+---
+
+<section id="about" class={styles.whoAmISection}>
+  <div class={styles.whoAmIContainer}>
+    <div class={styles.textContent}>
+      <h2 class={styles.whoAmITitle}>{about.frontmatter.title}</h2>
+      <p class={styles.subtitle}>{about.frontmatter.subtitle}</p>
+      <div class={styles.personalInfo}>
+        <div class={styles.content} set:html={about.compiledContent()} />
+        <div class={styles.experience}>
+          <div class={styles.experienceIcon}>✓</div>
+          <span>10+ años de experiencia</span>
+        </div>
+      </div>
+    </div>
+    <div class={styles.imageContent}>
+      <div class={styles.imageContainer}>
+        <img
+          src="/src/assets/laura.webp"
+          alt="Laura Ponce Allende - Abogada Ambiental"
+          class={styles.profileImage}
+        />
+        <div class={styles.floatingIcon}>
+          <Leaf size={24} />
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class={styles.cardsContainer}>
+    <CardAbout
+      title="Experiencia"
+      subtitle="Años de práctica en derecho ambiental y litigios estratégicos"
+      iconName="shield"
+    />
+    <CardAbout
+      title="Especialización"
+      subtitle="Formación continua en normativa ambiental nacional e internacional"
+      iconName="book-open"
+    />
+    <CardAbout
+      title="Compromiso"
+      subtitle="Dedicada a la protección ambiental y desarrollo sostenible"
+      iconName="users"
+    />
+  </div>
+</section>

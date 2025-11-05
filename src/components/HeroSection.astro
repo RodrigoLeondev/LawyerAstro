@@ -1,0 +1,30 @@
+---
+import ButtonSection from "./ui/ButtonSection.astro";
+import styles from "./styles/HeroSection.module.css";
+
+const heroButtons = [
+  {
+    text: "Conoce los Servicios",
+    href: "#servicios",
+    variant: "primary" as const,
+  },
+  {
+    text: "Acerca de Mí",
+    href: "#about",
+    variant: "secondary" as const,
+  },
+];
+---
+
+<section class={styles.heroSection}>
+  <div class={styles.container}>
+    <h1 class={styles.title}>
+      Protegiendo el Medio Ambiente a través del Derecho
+    </h1>
+    <p class={styles.subtitle}>
+      Asesoría Legal Especializada en Derecho Ambiental. Comprometida con la
+      Protección del Medio Ambiente y el Desarrollo Sostenible.
+    </p>
+    <ButtonSection buttons={heroButtons} alignment="center" />
+  </div>
+</section>

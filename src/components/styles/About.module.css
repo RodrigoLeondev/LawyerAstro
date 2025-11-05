@@ -1,0 +1,226 @@
+.aboutSection {
+  padding: 4rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto 4rem;
+}
+
+.title {
+  font-size: 2.5rem;
+  color: #2d5016;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #666;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-style: italic;
+}
+
+.content {
+  line-height: 1.8;
+  color: #333;
+  font-size: 1.1rem;
+  background-color: #fdfdfd;
+  border: #f7f4f4 solid 1px;
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+.content p {
+  margin-bottom: 1.5rem;
+}
+
+.whoAmISection {
+  padding: 6rem 2rem;
+  background: linear-gradient(135deg, #f8fcf8 0%, #ffffff 100%);
+}
+
+.whoAmIContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.textContent {
+  padding-right: 2rem;
+}
+
+.whoAmITitle {
+  font-size: 2.8rem;
+  color: #2d5016;
+  margin-bottom: 2rem;
+  font-weight: 700;
+  position: relative;
+}
+
+.whoAmITitle::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: #2d5016;
+  margin-top: 1rem;
+}
+
+.whoAmISection .subtitle {
+  font-size: 1.3rem;
+  color: #666;
+  margin-bottom: 1.5rem;
+  font-style: italic;
+  text-align: left;
+}
+
+.personalInfo {
+  font-size: 1.1rem;
+  line-height: 1.8;
+}
+
+.personalInfo .content {
+  color: #333;
+  margin-bottom: 2rem;
+  line-height: 1.8;
+}
+
+.personalInfo .content p {
+  margin-bottom: 1.5rem;
+}
+
+.experience {
+  display: flex;
+  align-items: center;
+  color: #2d5016;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.experienceIcon {
+  width: 24px;
+  height: 24px;
+  background-color: #2d5016;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 0.8rem;
+  margin-right: 0.8rem;
+}
+
+.imageContent {
+  display: flex;
+  justify-content: center;
+}
+
+.imageContainer {
+  position: relative;
+  width: 350px;
+  height: 400px;
+}
+
+.profileImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(45, 80, 22, 0.2);
+}
+
+.floatingIcon {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  background-color: #2d5016;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  box-shadow: 0 8px 20px rgba(45, 80, 22, 0.3);
+}
+
+.floatingIcon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.cardsContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+@media (max-width: 1024px) {
+  .whoAmIContainer {
+    gap: 3rem;
+  }
+
+  .imageContainer {
+    width: 300px;
+    height: 350px;
+  }
+
+  .textContent {
+    padding-right: 1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .whoAmISection {
+    padding: 4rem 1rem;
+  }
+
+  .whoAmIContainer {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    text-align: center;
+  }
+
+  .textContent {
+    padding-right: 0;
+    order: 2;
+  }
+
+  .imageContent {
+    order: 1;
+  }
+
+  .imageContainer {
+    width: 280px;
+    height: 320px;
+  }
+
+  .whoAmITitle {
+    font-size: 2.2rem;
+  }
+
+  .whoAmITitle::after {
+    margin: 1rem auto 0;
+  }
+
+  .aboutSection {
+    padding: 2rem 1rem;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .cardsContainer {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
